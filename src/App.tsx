@@ -1,10 +1,14 @@
 import './App.css'
+import { BrowserRouter } from 'react-router-dom'
+import SignUpPage from './components/signup/signup'
 
 function App() {
 
   return (
     <div>
-      <h1>Hello World!</h1>
+      <BrowserRouter>
+        <SignUpPage />
+      </BrowserRouter>
     </div>
   )
 }
