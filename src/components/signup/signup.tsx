@@ -4,7 +4,12 @@ function SignUp() {
 
     return (
         <div className="pt-5">
-            This is Sign Up page
+            <label htmlFor="">Username *</label>
+            <input type="text" name="username" id="username" required />
+            <label htmlFor="">Password *</label>
+            <input type="password" name="password" id="password" required />
+            <label htmlFor="">Confirm Password *</label>
+            <input type="password" name="confirmPassword" id="confirm-password" required />
         </div>
     )
 }
@@ -13,7 +18,10 @@ function SignIn() {
 
     return (
         <div className="pt-5">
-            This is Sign In page
+            <label htmlFor="">Username *</label>
+            <input type="text" name="username" id="username" required />
+            <label htmlFor="">Password *</label>
+            <input type="password" name="password" id="password" required />
         </div>
     )
 }
