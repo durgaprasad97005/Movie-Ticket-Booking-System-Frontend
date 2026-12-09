@@ -1,15 +1,24 @@
-import { Link, Routes, Route } from "react-router-dom";
+import { NavLink, Routes, Route } from "react-router-dom";
+
+interface NavItemProps {
+    isActive: boolean;
+}
+
+const navLinkStyles = ({isActive}: NavItemProps) => ({
+    color: isActive ? "white" : "black", 
+    backgroundColor: isActive ? "blue" : "white",
+});
 
 function SignUp() {
 
     return (
-        <div className="pt-5">
+        <div className="pt-5 flex flex-col">
             <label htmlFor="">Username *</label>
-            <input type="text" name="username" id="username" required />
+            <input className="border" type="text" name="username" id="username" required />
             <label htmlFor="">Password *</label>
-            <input type="password" name="password" id="password" required />
+            <input className="border" type="password" name="password" id="password" required />
             <label htmlFor="">Confirm Password *</label>
-            <input type="password" name="confirmPassword" id="confirm-password" required />
+            <input className="border" type="password" name="confirmPassword" id="confirm-password" required />
         </div>
     )
 }
@@ -17,11 +26,11 @@ function SignUp() {
 function SignIn() {
 
     return (
-        <div className="pt-5">
+        <div className="pt-5 flex flex-col">
             <label htmlFor="">Username *</label>
-            <input type="text" name="username" id="username" required />
+            <input className="border" type="text" name="username" id="username" required />
             <label htmlFor="">Password *</label>
-            <input type="password" name="password" id="password" required />
+            <input className="border" type="password" name="password" id="password" required />
         </div>
     )
 }
@@ -32,8 +41,8 @@ function SignUpPage() {
         <div className="flex justify-center h-[100vh] items-center">
             <div className="border w-xl h-100 p-5">
                 <nav className="flex justify-around">
-                    <Link to="/">Sign Up</Link>
-                    <Link to={"/sign-in"}>Sing In</Link>
+                    <NavLink to="/" style={navLinkStyles}>Sign Up</NavLink>
+                    <NavLink to="/sign-in" style={navLinkStyles}>Sing In</NavLink>
                 </nav>
                 <Routes>
                     <Route path="/" element={<SignUp />} />
