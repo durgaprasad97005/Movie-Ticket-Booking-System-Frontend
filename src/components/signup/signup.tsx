@@ -5,8 +5,10 @@ interface NavItemProps {
 }
 
 const navLinkStyles = ({isActive}: NavItemProps) => ({
-    color: isActive ? "white" : "black", 
-    backgroundColor: isActive ? "blue" : "white",
+    color: isActive ? "blue" : "black", 
+    borderBottom: isActive ? "1px solid black" : "none", 
+    fontWeight: isActive ? "bold" : "normal", 
+    // backgroundColor: isActive ? "blue" : "white",
 });
 
 function SignUp() {
@@ -42,6 +44,7 @@ function SignUpPage() {
             <div className="border w-xl h-100 p-5">
                 <nav className="flex justify-around">
                     <NavLink to="/" style={navLinkStyles}>Sign Up</NavLink>
+                    <p>|</p>
                     <NavLink to="/sign-in" style={navLinkStyles}>Sing In</NavLink>
                 </nav>
                 <Routes>
