@@ -21,6 +21,8 @@ function SignUp() {
             <input className="border" type="password" name="password" id="password" required />
             <label htmlFor="">Confirm Password *</label>
             <input className="border" type="password" name="confirmPassword" id="confirm-password" required />
+            <br />
+            <input className="bg-blue-500 text-white font-bold" type="submit" value="Submit" />
         </div>
     )
 }
@@ -33,6 +35,8 @@ function SignIn() {
             <input className="border" type="text" name="username" id="username" required />
             <label htmlFor="">Password *</label>
             <input className="border" type="password" name="password" id="password" required />
+            <br />
+            <input className="bg-blue-500 text-white font-bold" type="submit" value="Submit" />
         </div>
     )
 }
