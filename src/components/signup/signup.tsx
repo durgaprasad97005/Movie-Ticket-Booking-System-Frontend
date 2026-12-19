@@ -57,13 +57,16 @@ function SignUpPage() {
         <div className="flex justify-center h-[100vh] items-center">
             <div className="border w-xl h-100 p-5">
                 <nav className="flex justify-around">
-                    <NavLink to="/" style={navLinkStyles}>Sign Up</NavLink>
-                    <p>|</p>
-                    <NavLink to="/sign-in" style={navLinkStyles}>Sing In</NavLink>
+                    <div>
+                        <NavLink to="/signup-signin/sign-up" style={navLinkStyles}>Sign Up</NavLink>
+                    </div>
+                    <div>
+                        <NavLink to="/signup-signin/sign-in" style={navLinkStyles}>Sing In</NavLink>
+                    </div>                    
                 </nav>
                 <Routes>
-                    <Route path="/" element={<SignUp />} />
-                    <Route path="/sign-in" element={<SignIn />} />
+                    <Route path="sign-up" element={<SignUp />} />
+                    <Route path="sign-in" element={<SignIn />} />
                 </Routes>
             </div>
         </div>

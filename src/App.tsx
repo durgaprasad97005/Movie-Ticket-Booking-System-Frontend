@@ -1,13 +1,13 @@
 import './App.css'
 import { BrowserRouter } from 'react-router-dom'
-import SignUpPage from './components/signup/signup'
+import Navbar from './components/navbar/navbar'
 
 function App() {
 
   return (
     <div>
       <BrowserRouter>
-        <SignUpPage />
+        <Navbar />
       </BrowserRouter>
     </div>
   )
